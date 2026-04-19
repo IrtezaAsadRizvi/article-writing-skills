@@ -6,6 +6,14 @@
 
 ---
 
+## Available skills
+
+| Skill | Thinking style |
+|---|---|
+| [`andrej-karpathy/`](./andrej-karpathy/SKILL.md) | First-principles, code-forward, intuition-before-formalism — explore topics the way Andrej Karpathy writes about neural networks, training, and ML systems. |
+
+*More skills are being added. Contributions welcome — see below.*
+
 ## What this repo is
 
 This repo holds **"article-writing skills"** — structured prompts that capture *how* a specific well-known engineer or researcher approaches a topic: what they notice first, what they strip away, which analogies they reach for, how they build intuition before formalism, how they sequence an explanation.
@@ -39,14 +47,6 @@ Open the skill's `SKILL.md`, copy its contents, and paste it as a **system promp
 ### With any other LLM
 
 The skills are plain Markdown — they work anywhere you can supply a system prompt or preamble.
-
-## Available skills
-
-| Skill | Thinking style |
-|---|---|
-| [`andrej-karpathy/`](./andrej-karpathy/SKILL.md) | First-principles, code-forward, intuition-before-formalism — explore topics the way Andrej Karpathy writes about neural networks, training, and ML systems. |
-
-*More skills are being added. Contributions welcome — see below.*
 
 ## Who this is for
 
