@@ -11,6 +11,7 @@
 | Skill | Thinking style |
 |---|---|
 | [`andrej-karpathy/`](./andrej-karpathy/SKILL.md) | First-principles, code-forward, intuition-before-formalism — explore topics the way Andrej Karpathy writes about neural networks, training, and ML systems. |
+| [`divad/`](./divad/SKILL.md) | Verdict-first, builder-tested, blunt — write Medium roundups and how-tos about AI and software engineering the way Divad does, with a named maker, a hard number, and a caveat for every recommendation. |
 
 *More skills are being added. Contributions welcome — see below.*
 
